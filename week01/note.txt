@@ -1,0 +1,45 @@
+Embedded Algorithm - Week 1
+https://leetcode.com/problem-list/w5s9pzgi/
+
+
+
+88. Merge Sorted Array
+54.5%
+Easy
+
+20. Valid Parentheses
+43.8%
+Easy
+
+1662. Check If Two String Arrays are Equivalent
+86.1%
+Easy
+
+1431. Kids With the Greatest Number of Candies
+88.0%
+Easy
+
+657. Robot Return to Origin
+76.5%
+Easy
+
+389. Find the Difference
+60.2%
+Easy
+
+643. Maximum Average Subarray I
+47.3%
+Easy
+
+3. Longest Substring Without Repeating Characters
+38.7%
+Med.
+
+49. Group Anagrams
+72.3%
+Med.
+
+383. Ransom Note
+65.7%
+Easy
+
