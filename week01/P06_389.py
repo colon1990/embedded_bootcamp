@@ -24,3 +24,16 @@ Constraints:
 t.length == s.length + 1
 s and t consist of lowercase English letters.
 """
+
+class Solution(object):
+    def findTheDifference(self, s, t):
+        """
+        :type s: str
+        :type t: str
+        :rtype: str
+        """
+        res = 0
+        # XOR all characters in both strings
+        for char in s + t:
+            res ^= ord(char)
+        return chr(res)
